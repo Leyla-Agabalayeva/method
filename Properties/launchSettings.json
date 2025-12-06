@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "new progarm": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
